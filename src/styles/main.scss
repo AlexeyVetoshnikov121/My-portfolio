@@ -1,0 +1,19 @@
+@import "./variables.scss";
+@import "./fonts.scss";
+@import "./utils.scss";
+@import "./globals.scss";
+
+/* тут общие файлы по стилям */
+@import "./base.scss";
+
+@import "tailwindcss";
+
+@theme {
+    --breakpoint-mob: 720px;
+    --breakpoint-tablet: 1140px;
+    --breakpoint-dev: 1440px;   
+
+    --breakpoint-custom-mob: 620px;
+    --breakpoint-custom-tablet: 1350px;
+    --breakpoint-custom-dev: 1750px;
+}

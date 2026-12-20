@@ -1,0 +1,26 @@
+.wrapper {
+    display: flex;
+    max-width: var(--offsetWidth);
+    padding-inline: var(--paddingX);
+
+    @media (width < 1350px) {
+        padding-inline: calc(var(--paddingX) / 2);
+    }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
+.no-scroll::-webkit-scrollbar { 
+  display: none;
+}
