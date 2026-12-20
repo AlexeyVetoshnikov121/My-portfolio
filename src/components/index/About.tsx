@@ -314,7 +314,7 @@ function Value(props: any) {
         title
     } = props
 
-    const [ref, value] = useCountUp(+title, 2200)
+    const [ref, value]: any = useCountUp(+title, 2200)
     
     return (
         <div className="relative flex items-center gap-x-[12px] w-full min-w-[400px]
